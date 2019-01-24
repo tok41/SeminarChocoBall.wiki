@@ -56,3 +56,14 @@ $ pip3 install -r requirements.txt
 
 ### Windows
 
+#### Python3のインストール
+はじめに、インストールされているPythonのバージョンを確認します。
+
+Pythonの[公式ページ](https://www.python.jp/install/windows/install_py3.html)
+
+起動
+> py
+
+>py --version
+Python 3.7.2
+
