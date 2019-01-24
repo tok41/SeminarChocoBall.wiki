@@ -55,44 +55,51 @@ $ pip3 install -r requirements.txt
 ```
 
 ### Windows
+Windows環境に不慣れなので、より良い方法がある可能性があります。
+ご存知の方は修正案をご提案してください。
+または、ご自分で環境構築をお願いします。
 
-#### Python3のインストール
-はじめに、インストールされているPythonのバージョンを確認します。
+#### Anacondaのインストール
+Anacondaとは、Pythonのディストリビューションの一つで、科学技術計算関連のパッケージがひとまとめになっています。
+jupyterlabやコンソールなども使えるので、WindowsではAnacondaを使って環境を構築します。  
+ちなみに、MacやLinuxでも使えます。
 
-Anaconda
-https://www.anaconda.com/download/#windows
-Downloadボタンを押すと、メールアドレスの入力を促されるが、無視して、Xボタンで閉じてよいです。
+Anacondaの公式ダウンロードサイトからインストーラをダウンロードします。  
+https://www.anaconda.com/download
 
-インストーラを実行。
+2019年1月現在で最新の「Python3.7version」をダウンロードします。
+Downloadボタンを押すと、メールアドレスの入力を促されるwindowがポップアップしますが、無視してXボタンで閉じてよいです。
 
-特に何も変更する必要無く、インストールを実行する。
+ダウンロードが完了したらインストーラを実行します。
+デフォルトの状態で、特に何も変更する必要無くインストールを実行します。
+インストール先等、こだわりがあれば変更してください。
 
-スタートメニューに「Anaconda Navigator」が作られているので、起動。
-Jupyter labを起動（Launch）する。
-すると、ブラウザが開き、jupyterlabが操作できる。
+インストールが終わると、スタートメニューに「Anaconda Navigator」が作られているので起動します。
+起動できたら、インストールは完了です。
 
-OtherのTerminalを開き、以下のコマンドでpymc3をインストールする。
-conda install ptmc3
+#### pymc3のインストール
+次に、Anacondaに含まれていないパッケージをインストールします。
 
-または、Environmentsからpymcを検索してApply。
+インストールはAnaconda NavigatorからGUIでインストールできます。
 
+サイドバーの「Environments」をクリックし、
+右側のパネルの「Installed」と表示されているドロップダウンリストからAllを選択します。
+この中からpymc3を検索してApplyボタンを押下します。
 
-素のPython
-Pythonの[公式ページ](https://www.python.jp/install/windows/install_py3.html)
+#### Anaconda以外の方法
+##### 公式のPython
+以下のPythonの公式ページからインストーラをダウンロードして実行。  
+https://www.python.jp/install/windows/install_py3.html
 
-起動
-> py
+パッケージは、本リポジトリのrequirements.txtをpipでインストールする。
 
->py --version
-Python 3.7.2
-
-pipをどやって使うんだろう。。。
-
-WinPython
-削除とか楽らしい。
+##### WinPython
+削除などが楽らしい
 
 ### インストールの確認
-jupyter labの起動
+コンソール等でPythonを起動。
+以下を入力し、エラーが出なければインストールは完了。
 
+```
 import pymc3 as pm
-えらーが出なければOK
+```
