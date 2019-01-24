@@ -59,6 +59,25 @@ $ pip3 install -r requirements.txt
 #### Python3のインストール
 はじめに、インストールされているPythonのバージョンを確認します。
 
+Anaconda
+https://www.anaconda.com/download/#windows
+Downloadボタンを押すと、メールアドレスの入力を促されるが、無視して、Xボタンで閉じてよいです。
+
+インストーラを実行。
+
+特に何も変更する必要無く、インストールを実行する。
+
+スタートメニューに「Anaconda Navigator」が作られているので、起動。
+Jupyter labを起動（Launch）する。
+すると、ブラウザが開き、jupyterlabが操作できる。
+
+OtherのTerminalを開き、以下のコマンドでpymc3をインストールする。
+conda install ptmc3
+
+または、Environmentsからpymcを検索してApply。
+
+
+素のPython
 Pythonの[公式ページ](https://www.python.jp/install/windows/install_py3.html)
 
 起動
@@ -67,3 +86,13 @@ Pythonの[公式ページ](https://www.python.jp/install/windows/install_py3.htm
 >py --version
 Python 3.7.2
 
+pipをどやって使うんだろう。。。
+
+WinPython
+削除とか楽らしい。
+
+### インストールの確認
+jupyter labの起動
+
+import pymc3 as pm
+えらーが出なければOK
